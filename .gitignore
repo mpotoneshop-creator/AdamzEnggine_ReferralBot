@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+*.bak
+bot_backup.py
+*.sqlite3
